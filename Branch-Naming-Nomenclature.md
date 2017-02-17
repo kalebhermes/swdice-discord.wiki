@@ -9,8 +9,8 @@ The scope of your patch can fall into one of the following categories
 * m - maintenance - you might use the maintenance tag when restructuring of the code is necessary, or code cleanup is being done.
 
 ### Examples
-* f/add-traditional-dice-rolls - a feature branch that adds traditional dice rolling to the bot.
-* b/unhandled-exception - a bug fix for handing errors on an unexpected values.
-* m/roller-reorg - a maintenance patch that restructures the way that rolling is handled.  
+* _f/add-traditional-dice-rolls_ - a feature branch that adds traditional dice rolling to the bot.
+* _b/unhandled-exception_ - a bug fix for handing errors on an unexpected values.
+* _m/roller-reorg_ - a maintenance patch that restructures the way that rolling is handled.  
 
 
